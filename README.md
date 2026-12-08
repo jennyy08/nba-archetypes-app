@@ -62,11 +62,11 @@ backend/.venv/bin/python -m pip install -r backend/requirements.txt
 
 The command fetches traditional and advanced per-game stats through `nba_api`, joins them by NBA player ID, and checks that the players have the fields used by the app. It replaces `public/data/players.json` only after the checks pass. Explore Roles and Compare Players show the date of the last published update. Reload the app after refreshing.
 
-### Nightly updates on GitHub
+### Daily published updates
 
-The **Refresh NBA stats** workflow runs nightly at 08:37 UTC once it is on the repository’s default branch. You can also start it under **Actions** → **Refresh NBA stats** → **Run workflow**. It commits only the updated JSON file and skips the commit if the data is identical. If a request or validation fails, the prior snapshot stays in use.
+The published app uses the latest validated `public/data/players.json` on `main`. A macOS LaunchAgent runs the refresh from a dedicated checkout, commits only a changed snapshot, and pushes it to GitHub for Vercel to deploy. If a request or validation fails, the prior snapshot stays in use.
 
-A Vercel project connected to the same production branch can deploy these data commits through its Git integration. Check the first run in GitHub Actions and confirm it created a Vercel deployment.
+On the publishing Mac, run `launchctl kickstart "gui/$(id -u)/com.nba-archetypes.refresh"` to trigger the job on demand. Its log is at `~/Library/Application Support/NBA Archetypes/refresh.log`. The GitHub Actions workflow is available for manual diagnostics.
 
 ## Project structure
 

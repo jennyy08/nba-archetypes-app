@@ -1,8 +1,6 @@
 name: Refresh NBA stats
 
 on:
-  schedule:
-    - cron: '37 8 * * *'
   workflow_dispatch:
 
 permissions:
