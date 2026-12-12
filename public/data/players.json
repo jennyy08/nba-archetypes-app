@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-11T15:05:24Z",
+  "updatedAt": "2026-12-12T15:00:08Z",
   "features": [
     "PTS",
     "REB",
@@ -572,7 +572,7 @@
       "min": 34.6,
       "PTS": 25.0,
       "REB": 10.8,
-      "AST": 2.7,
+      "AST": 2.6,
       "STL": 1.1,
       "BLK": 1.5,
       "TOV": 2.0,
@@ -582,7 +582,7 @@
       "DREB": 8.0,
       "USG_PCT": 0.28,
       "TS_PCT": 0.598,
-      "AST_PCT": 0.131
+      "AST_PCT": 0.129
     },
     {
       "name": "Anthony Edwards",
@@ -5270,7 +5270,7 @@
     {
       "name": "Jordan Poole",
       "playerId": 1629673,
-      "team": "NOP",
+      "team": "BKN",
       "age": 27.0,
       "gp": 19,
       "min": 21.9,
@@ -6384,12 +6384,12 @@
       "name": "Kyshawn George",
       "playerId": 1642273,
       "team": "WAS",
-      "age": 22.0,
+      "age": 23.0,
       "gp": 24,
       "min": 33.9,
       "PTS": 18.1,
       "REB": 4.7,
-      "AST": 4.4,
+      "AST": 4.5,
       "STL": 0.8,
       "BLK": 1.3,
       "TOV": 2.7,
@@ -6399,7 +6399,7 @@
       "DREB": 4.0,
       "USG_PCT": 0.225,
       "TS_PCT": 0.595,
-      "AST_PCT": 0.202
+      "AST_PCT": 0.203
     },
     {
       "name": "LJ Cryer",
@@ -7118,7 +7118,7 @@
     {
       "name": "Michael Porter Jr.",
       "playerId": 1629008,
-      "team": "BKN",
+      "team": "NOP",
       "age": 28.0,
       "gp": 22,
       "min": 33.9,
@@ -7896,7 +7896,7 @@
       "name": "Onyeka Okongwu",
       "playerId": 1630168,
       "team": "ATL",
-      "age": 25.0,
+      "age": 26.0,
       "gp": 23,
       "min": 31.2,
       "PTS": 13.8,
@@ -9239,7 +9239,7 @@
     {
       "name": "Terance Mann",
       "playerId": 1629611,
-      "team": "BKN",
+      "team": "NOP",
       "age": 30.0,
       "gp": 12,
       "min": 10.6,
@@ -9638,7 +9638,7 @@
     {
       "name": "Trey Murphy III",
       "playerId": 1630530,
-      "team": "NOP",
+      "team": "BKN",
       "age": 26.0,
       "gp": 16,
       "min": 32.9,
